@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🏆 Your Perfect Daily Routine</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="nav-bar">
+    <button id="homeBtn">🏠 Home</button>
+    <input type="date" id="datePicker">
+    <button id="todayBtn">Today</button>
+    <label class="dark-mode-toggle">
+      🌙
+      <input type="checkbox" id="darkModeToggle">
+    </label>
+  </div>
+</header>
+
+<main>
+  <div id="routineCards" class="cards-container"></div>
+</main>
+
+<!-- Daily Modal -->
+<div id="dailyModal" class="modal">
+  <div class="modal-content">
+    <button class="closeBtn">× Back to Month</button>
+    <h2 id="modalDate"></h2>
+    <div id="modalTasks" class="modal-tasks"></div>
+  </div>
+</div>
+</body>
+</html>
